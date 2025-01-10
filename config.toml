@@ -27,7 +27,7 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 #patcher-args = "-e 'GmsCore support' -OPackageNameYouTube='app.rvx.android.youtube' -e 'Custom branding name for YouTube' -OAppName='RVXG' -e 'Custom branding icon for YouTube' -OappIcon='afn_red'"
 patcher-args = """\
   -OpackageNameYouTube='app.rvx2.android.youtube' \
-  -OappName='RVX2' \
+  -OappName="RVX2" \
   -OappIcon='revancify_blue' \
   """
   
