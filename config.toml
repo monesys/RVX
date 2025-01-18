@@ -22,6 +22,7 @@ patches-source = "inotia00/revanced-patches"
 cli-source = "inotia00/revanced-cli"
 rv-brand = "ReVanced Extended"
 build-mode = "apk"
+patches-version = 'dev'
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 # archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 #patcher-args = "-e 'GmsCore support' -OPackageNameYouTube='app.rvx.android.youtube' -e 'Custom branding name for YouTube' -OAppName='RVXG' -e 'Custom branding icon for YouTube' -OappIcon='afn_red'"
