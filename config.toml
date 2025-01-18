@@ -25,12 +25,12 @@ build-mode = "apk"
 patches-version = 'dev'
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 # archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
-#patcher-args = "-e 'GmsCore support' -OPackageNameYouTube='app.rvx.android.youtube' -e 'Custom branding name for YouTube' -OAppName='RVXG' -e 'Custom branding icon for YouTube' -OappIcon='afn_red'"
-patcher-args = """\
-  -OpackageNameYouTube='app.rvx2.android.youtube' \
-  -OappName="XRR2" \
-  -OappIcon='revancify_blue' \
-  """
+patcher-args = "-e 'GmsCore support' -OPackageNameYouTube='app.rvx3.android.youtube' -e 'Custom branding name for YouTube' -OAppName='XRR3' -e 'Custom branding icon for YouTube' -OappIcon='revancify_blue'"
+#patcher-args = """\
+#  -OpackageNameYouTube='app.rvx2.android.youtube' \
+#  -OappName="XRR2" \
+#  -OappIcon='revancify_blue' \
+#  """
   
 [YouTube]
 enabled = false
